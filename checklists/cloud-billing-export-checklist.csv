@@ -1,0 +1,10 @@
+cloud,check_item,primary_source_url
+aws,Enable CUR to S3 with finance-approved granularity,https://docs.aws.amazon.com/cur/latest/userguide/what-is-cur.html
+aws,Cost Explorer CSV fallback covers finance periods,https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html
+aws,Export includes 3-6 months credits tax and commitment rows,https://docs.aws.amazon.com/cur/latest/userguide/what-is-cur.html
+azure,Scheduled Cost Management exports to storage,https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/group-filter/export-data
+azure,Export scope matches finance allocation model,https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/group-filter/export-data
+gcp,Billing export to BigQuery enabled in controlled dataset,https://cloud.google.com/billing/docs/how-to/export-data-bigquery
+gcp,Tag-level history plan documented (BigQuery preferred),https://cloud.google.com/billing/docs/how-to/export-data-bigquery
+all,Redact IDs per policy; keep service region tag cost columns,https://docs.aws.amazon.com/cur/latest/userguide/what-is-cur.html
+all,Confirm export-only handoff (no production credentials),https://docs.aws.amazon.com/cur/latest/userguide/what-is-cur.html

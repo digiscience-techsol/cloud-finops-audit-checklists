@@ -1,0 +1,15 @@
+id,category,check_item,primary_source_url
+1,visibility,Named bill owner reviews costs monthly per account or business unit,https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/wellarchitected-cost-optimization-pillar.html
+2,visibility,Cost Explorer enabled and at least one monthly budget with alerts,https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html
+3,visibility,Month-over-month deltas by service documented,https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html
+4,visibility,Cost anomaly monitor on high-spend services,https://docs.aws.amazon.com/cost-management/latest/userguide/manage-ad.html
+5,allocation,Required allocation tag coverage measured; untagged threshold defined,https://docs.aws.amazon.com/whitepapers/latest/tagging-best-practices/tagging-best-practices.html
+6,waste,Unattached EBS volumes in available state reviewed,https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-volumes.html
+7,waste,Idle load balancers and NAT gateways flagged where safe,https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html
+8,waste,Unassociated Elastic IPs released,https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html
+9,waste,Snapshot and AMI retention aligned with backup policy,https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-creating-snapshot.html
+10,rightsizing,Compute Optimizer or utilization data for top EC2/RDS,https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is.html
+11,commitments,Savings Plan or RI coverage vs utilization reviewed,https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html
+12,operations,Non-production stop/start or scale-down documented,https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/wellarchitected-cost-optimization-pillar.html
+13,observability,CloudWatch retention and data transfer on top services reviewed,https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/wellarchitected-cost-optimization-pillar.html
+14,ai_spend,SageMaker Bedrock and GPU EC2 lines have named owners,https://www.finops.org/wg/finops-for-ai-overview/
