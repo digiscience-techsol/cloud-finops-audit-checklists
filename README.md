@@ -21,14 +21,6 @@ Web mirror (same substance, updated with site editorial policy):
 https://digisciencetechsol.com/guides/aws-cost-audit-checklist/  
 https://digisciencetechsol.com/guides/export-cloud-billing-data-aws-azure-gcp/
 
-## At a glance
-
-![The 14-check AWS cost audit in five stages](docs/audit-map.png)
-
-## Quick scan (read-only)
-
-`./scripts/find-idle-aws-resources.sh us-east-1` lists unattached EBS volumes (check 6), unassociated Elastic IPs (check 8) and snapshots older than 90 days (check 9). It needs AWS CLI v2 and credentials with `ec2:Describe*` only, and changes nothing. Review every result against your backup and ownership policy before deleting anything.
-
 ## Honest limits
 
 - **Not affiliated with AWS, Microsoft, or Google.** Checklists summarize public vendor documentation and common practitioner routines.
